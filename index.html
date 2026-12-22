@@ -4,31 +4,73 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>QuoteCraft: Jobsite Estimates — Fast Trades PDF · No Sub</title>
+  <meta name="description" content="Quote plumbing, electrical, and renovation jobs offline on iPhone and iPad. Convert estimates to work orders and invoices, track hidden gross margin, capture client signatures, and export branded A4 PDFs — $7.99 one-time." />
+  <meta name="apple-itunes-app" content="app-id=6845496732" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://uy2010cctv.github.io/quotecraft-site/" />
+  <meta property="og:title" content="QuoteCraft: Jobsite Estimates — Fast Trades PDF · No Sub" />
+  <meta property="og:description" content="Quote plumbing, electrical, and renovation jobs offline on iPhone and iPad. Convert estimates to work orders and invoices, track hidden gross margin, capture client signatures, and export branded A4 PDFs — $7.99 one-time." />
+  <meta property="og:image" content="https://uy2010cctv.github.io/quotecraft-site/assets/shot1.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="QuoteCraft: Jobsite Estimates — Fast Trades PDF · No Sub" />
+  <meta name="twitter:description" content="Quote plumbing, electrical, and renovation jobs offline on iPhone and iPad. Convert estimates to work orders and invoices, track hidden gross margin, capture client signatures, and export branded A4 PDFs — $7.99 one-time." />
+  <meta name="twitter:image" content="https://uy2010cctv.github.io/quotecraft-site/assets/shot1.jpg" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
   <style>
     :root { --bg: #F4F0E6; --card: #FDFBF7; --ink: #17191C; --accent: #D9531E; --border: #DDD5C5; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background-color: var(--bg); background-image: linear-gradient(to right, #DDD5C555 1px, transparent 1px), linear-gradient(to bottom, #DDD5C555 1px, transparent 1px); background-size: 28px 28px; color: var(--ink); line-height: 1.6; }
-    .wrap { max-width: 1040px; margin: 0 auto; padding: 48px 24px 80px; }
-    .masthead { display: flex; align-items: center; gap: 18px; border-top: 4px solid var(--ink); border-bottom: 1px solid var(--border); padding: 24px 0; margin-bottom: 36px; flex-wrap: wrap; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 44px 24px 80px; }
+    .masthead { display: flex; align-items: center; gap: 18px; border-top: 4px solid var(--ink); border-bottom: 1px solid var(--border); padding: 24px 0; margin-bottom: 28px; flex-wrap: wrap; }
     .masthead img { width: 72px; height: 72px; border-radius: 16px; box-shadow: 0 10px 24px rgba(0,0,0,0.16); }
     .eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
     h1 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif; font-size: clamp(32px, 5vw, 48px); line-height: 1.08; letter-spacing: -0.02em; }
-    .lead { font-size: 18px; opacity: 0.78; max-width: 720px; margin: 18px 0 36px; }
-    .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 18px; margin-bottom: 48px; }
+    .lead { font-size: 18px; opacity: 0.82; max-width: 740px; margin: 0 0 24px; }
+    .hero-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 40px; }
+    .btn-store { display: inline-flex; align-items: center; gap: 11px; background: var(--ink); color: #FFFFFF; text-decoration: none; padding: 12px 20px; border-radius: 11px; border: 1.5px solid var(--ink); box-shadow: 0 10px 22px rgba(0,0,0,0.14); transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease; }
+    .btn-store:hover { transform: translateY(-1px); background: var(--accent); border-color: var(--accent); }
+    .btn-store svg { width: 22px; height: 22px; fill: currentColor; flex-shrink: 0; }
+    .btn-sub { display: block; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.82; line-height: 1.1; }
+    .btn-main { display: block; font-size: 16px; font-weight: 700; line-height: 1.2; }
+    .hero-note { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; background: var(--card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 14px; color: var(--ink); }
+    .hero-note strong { color: var(--accent); }
+    .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 18px; margin-bottom: 52px; }
     .shot-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 10px; box-shadow: 0 14px 32px rgba(0,0,0,0.08); }
     .shot-card img { width: 100%; border-radius: 8px; display: block; }
-    .shot-card figcaption { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; letter-spacing: 0.08em; text-align: center; opacity: 0.7; margin-top: 8px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 42px; }
+    .shot-card figcaption { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; letter-spacing: 0.08em; text-align: center; opacity: 0.72; margin-top: 8px; }
+    .sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
+    .sec-head h2 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif; font-size: clamp(22px, 3vw, 28px); line-height: 1.15; letter-spacing: -0.015em; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 44px; }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 22px; }
-    .idx { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 700; color: var(--accent); display: block; margin-bottom: 8px; }
+    .card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+    .idx { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 700; color: var(--accent); }
+    .v2-pill { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); background: var(--bg); border: 1px solid var(--border); padding: 2px 7px; border-radius: 4px; }
     .card h3 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif; font-size: 17px; margin-bottom: 6px; }
-    .card p { font-size: 14px; opacity: 0.78; }
-    .pricing { background: var(--card); border: 2px solid var(--ink); border-radius: 12px; padding: 26px 28px; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 48px; }
-    .price { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 32px; font-weight: 800; color: var(--accent); }
-    .price span { font-size: 12px; color: var(--ink); opacity: 0.7; display: block; letter-spacing: 0.1em; }
-    footer { border-top: 1px solid var(--border); padding-top: 24px; display: flex; gap: 24px; flex-wrap: wrap; font-size: 14px; }
+    .card p { font-size: 14px; opacity: 0.8; }
+    .pricing { background: var(--card); border: 2px solid var(--ink); border-radius: 12px; padding: 26px 28px; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; margin-bottom: 48px; }
+    .pricing-title { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif; font-size: 24px; margin-bottom: 6px; }
+    .pricing-desc { font-size: 14px; opacity: 0.82; max-width: 560px; }
+    .pricing-cta { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+    .price { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 32px; font-weight: 800; color: var(--accent); text-align: right; line-height: 1.05; }
+    .price span { font-size: 11px; color: var(--ink); opacity: 0.72; display: block; letter-spacing: 0.1em; margin-top: 4px; }
+    .matrix { border-top: 1px solid var(--border); padding-top: 32px; margin-bottom: 40px; }
+    .matrix-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 14px; margin-top: 16px; }
+    .matrix-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+    .matrix-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+    .matrix-head strong { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif; font-size: 15px; }
+    .matrix-price { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; color: var(--accent); font-weight: 700; white-space: nowrap; }
+    .matrix-card p { font-size: 13px; opacity: 0.78; flex: 1; }
+    .matrix-links { display: flex; gap: 14px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 700; padding-top: 4px; }
+    .matrix-links a { color: var(--ink); text-decoration: none; }
+    .matrix-links a:hover { color: var(--accent); text-decoration: underline; }
+    footer { border-top: 1px solid var(--border); padding-top: 24px; display: flex; gap: 22px; flex-wrap: wrap; font-size: 14px; align-items: center; }
     footer a { color: var(--ink); text-decoration: none; font-weight: 600; }
     footer a:hover { text-decoration: underline; }
+    .copy { opacity: 0.62; }
+    @media (max-width: 640px) {
+      .pricing-cta { align-items: flex-start; }
+      .price { text-align: left; }
+    }
   </style>
 </head>
 <body>
@@ -36,33 +78,79 @@
     <header class="masthead">
       <img src="assets/icon.png" alt="QuoteCraft App Icon" />
       <div>
-        <div class="eyebrow">100% On-Device · No Subscription · iPhone &amp; iPad</div>
+        <div class="eyebrow">100% On-Device · No Subscription · iPhone &amp; iPad · v2.0</div>
         <h1>QuoteCraft: Jobsite Estimates</h1>
       </div>
     </header>
-    <p class="lead">Quote plumbing, electrical, and renovation jobs right on site. Pick materials & labor, calculate tax and discounts, and send a crisp A4 PDF—pay once, no monthly fees.</p>
+    <p class="lead">Quote plumbing, electrical, and renovation jobs right on site. Convert estimates into work orders and formal invoices in one tap, check private profit margins before you quote, capture on-site client signatures, and send crisp A4 PDFs — pay once, no monthly fees.</p>
+    <div class="hero-actions">
+      <a class="btn-store" href="https://apps.apple.com/app/id6845496732" target="_blank" rel="noopener noreferrer" aria-label="Download QuoteCraft on the App Store">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.54 2.83-1.34z"/></svg>
+        <span>
+          <span class="btn-sub">Download on the</span>
+          <span class="btn-main">App Store</span>
+        </span>
+      </a>
+      <div class="hero-note">Free to try · <strong>$7.99 Lifetime Pro</strong> · Pay once, own forever</div>
+    </div>
     <section class="shots">
-      <figure class="shot-card"><img src="assets/shot1.jpg" alt="Field Estimates in 30 Seconds." loading="lazy" /><figcaption>ON-SITE TRADES QUOTES</figcaption></figure><figure class="shot-card"><img src="assets/shot2.jpg" alt="Instant Line Items & Exact Totals." loading="lazy" /><figcaption>MATERIALS · LABOR · TAX</figcaption></figure><figure class="shot-card"><img src="assets/shot3.jpg" alt="Tap Once From Your Parts Price Book." loading="lazy" /><figcaption>REUSABLE CATALOG</figcaption></figure><figure class="shot-card"><img src="assets/shot4.jpg" alt="Your Company Header & License Info." loading="lazy" /><figcaption>BRANDED A4 PDF</figcaption></figure><figure class="shot-card"><img src="assets/shot5.jpg" alt="Zero Subscriptions. One-Time Pro." loading="lazy" /><figcaption>PAY ONCE · OWN FOREVER</figcaption></figure>
+      <figure class="shot-card"><img src="assets/shot1.jpg" alt="Field Estimates in 30 Seconds." loading="lazy" /><figcaption>ON-SITE TRADES QUOTES</figcaption></figure>
+      <figure class="shot-card"><img src="assets/shot2.jpg" alt="Instant Line Items &amp; Exact Totals." loading="lazy" /><figcaption>MATERIALS · LABOR · TAX</figcaption></figure>
+      <figure class="shot-card"><img src="assets/shot3.jpg" alt="Tap Once From Your Parts Price Book." loading="lazy" /><figcaption>REUSABLE CATALOG</figcaption></figure>
+      <figure class="shot-card"><img src="assets/shot4.jpg" alt="Your Company Header &amp; License Info." loading="lazy" /><figcaption>BRANDED A4 PDF</figcaption></figure>
+      <figure class="shot-card"><img src="assets/shot5.jpg" alt="Zero Subscriptions. One-Time Pro." loading="lazy" /><figcaption>PAY ONCE · OWN FOREVER</figcaption></figure>
     </section>
-    <section class="grid">
-      <div class="card"><span class="idx">01</span><h3>Jobsite Ticket Pipeline</h3><p>Move estimates from Pending to Accepted to Work Order with one swipe and zero cloud logins.</p></div>
-<div class="card"><span class="idx">02</span><h3>Parts & Labor Price Book</h3><p>Save your standard materials, hourly labor rates, and call-out fees for one-tap quoting on site.</p></div>
-<div class="card"><span class="idx">03</span><h3>Exact Decimal Totals</h3><p>Automatic materials vs. labor subtotals, percentage or fixed discounts, surcharges, and local tax.</p></div>
-<div class="card"><span class="idx">04</span><h3>Vector A4 PDF Exports</h3><p>Three crisp contractor layouts with custom company header, logo, terms, and client signature line.</p></div>
+    <section id="whats-new">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">Version 2.0 · Offline Craft Suite</div>
+          <h2>What&#39;s New &amp; Core Capabilities</h2>
+        </div>
+      </div>
+      <div class="grid">
+      <div class="card"><div class="card-top"><span class="idx">01</span><span class="v2-pill">v2.0</span></div><h3>Estimate → Work Order → Invoice</h3><p>Convert approved jobsite estimates into active work orders and formal client invoices in one tap, complete with deposit tracking and CSV ledger export.</p></div>
+      <div class="card"><div class="card-top"><span class="idx">02</span><span class="v2-pill">v2.0</span></div><h3>Private Profit &amp; Gross Margin HUD</h3><p>Track internal material costs and live gross margin privately while building quotes — automatically stripped out before generating client-facing PDFs.</p></div>
+      <div class="card"><div class="card-top"><span class="idx">03</span><span class="v2-pill">v2.0</span></div><h3>On-Site Signatures &amp; Site Photo PDFs</h3><p>Capture handwritten client approval right on your iPhone or iPad and attach site condition photo appendices into three crisp A4 contractor layouts.</p></div>
+      <div class="card"><div class="card-top"><span class="idx">04</span></div><h3>Parts Price Book &amp; Exact Decimals</h3><p>Store standard materials, hourly labor rates, and call-out fees for one-tap quoting with automatic materials vs. labor subtotals, discounts, and local tax.</p></div>
+      <div class="card"><div class="card-top"><span class="idx">05</span><span class="v2-pill">v2.0</span></div><h3>Job Calendar &amp; Contractor Insights</h3><p>Push scheduled jobs directly to Apple Calendar, manage repeat clients in your offline directory, and review revenue trends with Swift Charts.</p></div>
+      <div class="card"><div class="card-top"><span class="idx">06</span><span class="v2-pill">v2.0</span></div><h3>Face ID Vault, Siri &amp; JSON Backup</h3><p>Lock business records with Face ID or Touch ID, trigger quick actions via Siri Shortcuts, and export portable JSON backups to Files or iCloud Drive.</p></div>
+      </div>
     </section>
     <section class="pricing">
       <div>
         <div class="eyebrow">One-Time Lifetime License</div>
-        <h2 style="font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif; margin-bottom: 6px;">QuoteCraft Pro (Lifetime)</h2>
-        <p style="font-size: 14px; opacity: 0.8; max-width: 560px;">Unlock unlimited estimates, custom company logo, Modern Amber & Compact Site PDF templates, and clean watermark-free exports. Pay once, own forever.</p>
+        <h2 class="pricing-title">QuoteCraft Pro (Lifetime)</h2>
+        <p class="pricing-desc">Unlock unlimited estimates, 1-tap Work Order and Invoice conversion, private profit &amp; gross margin HUD, site photo appendix PDFs, custom company logo, Modern Amber &amp; Compact Site templates, and clean watermark-free exports.</p>
       </div>
-      <div class="price">$7.99<span>ONE-TIME · NO SUBSCRIPTION</span></div>
+      <div class="pricing-cta">
+        <div class="price">$7.99<span>ONE-TIME · NO SUBSCRIPTION</span></div>
+        <a class="btn-store" href="https://apps.apple.com/app/id6845496732" target="_blank" rel="noopener noreferrer" aria-label="Get QuoteCraft on the App Store">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.54 2.83-1.34z"/></svg>
+          <span>
+            <span class="btn-sub">Download on the</span>
+            <span class="btn-main">App Store</span>
+          </span>
+        </a>
+      </div>
+    </section>
+    <section class="matrix" aria-label="More Offline Tools">
+      <div class="eyebrow">Independent Offline Suite · Pay Once, Own Forever</div>
+      <div class="sec-head">
+        <h2>More Offline Tools</h2>
+      </div>
+      <div class="matrix-grid">
+        <div class="matrix-card"><div class="matrix-head"><strong>StampInk</strong><span class="matrix-price">$5.99 Lifetime</span></div><p>Local PDF Signer, Seals &amp; Redaction</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6845497105" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/stampink-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+        <div class="matrix-card"><div class="matrix-head"><strong>MoveInCheck</strong><span class="matrix-price">$6.99 Lifetime</span></div><p>Rental Handover &amp; Deposit Settlement PDFs</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6845498120" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/moveincheck-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+        <div class="matrix-card"><div class="matrix-head"><strong>CardVault</strong><span class="matrix-price">$5.99 Lifetime</span></div><p>Offline Dual-Sided Business Card OCR</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6845497278" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/cardvault-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+        <div class="matrix-card"><div class="matrix-head"><strong>QuickPhrase</strong><span class="matrix-price">$4.99 Lifetime</span></div><p>1-Tap Canned Replies Custom Keyboard</p><div class="matrix-links"><a href="https://apps.apple.com/app/id6845497230" target="_blank" rel="noopener noreferrer">App Store &nearr;</a><a href="https://uy2010cctv.github.io/quickphrase-site/" target="_blank" rel="noopener noreferrer">Website</a></div></div>
+      </div>
     </section>
     <footer>
+      <a href="https://apps.apple.com/app/id6845496732" target="_blank" rel="noopener noreferrer">App Store</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="support.html">Support</a>
       <a href="terms.html">Terms of Use</a>
-      <span style="opacity: 0.6;">© 2026 QuoteCraft · Kris Fang</span>
+      <span class="copy">&copy; 2026 QuoteCraft · Kris Fang</span>
     </footer>
   </div>
 </body>
